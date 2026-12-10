@@ -158,6 +158,8 @@ pipeline {
                 allowEmptyArchive: false
             )
 
+
+	script { 
             stage('Email Notification') {
                 emailext(
                     to: "${EMAIL_TO}",
@@ -174,4 +176,5 @@ pipeline {
             }
         }
     }
+}
 }
